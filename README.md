@@ -1,8 +1,8 @@
 # Brinday
 
-[![Last commit](https://img.shields.io/github/last-commit/Kodoku05/u-jackxyz72-one-word-for-monday-b652034d)](https://github.com/Kodoku05/u-jackxyz72-one-word-for-monday-b652034d/commits/main)
-[![Repository size](https://img.shields.io/github/repo-size/Kodoku05/u-jackxyz72-one-word-for-monday-b652034d)](https://github.com/Kodoku05/u-jackxyz72-one-word-for-monday-b652034d)
-[![License](https://img.shields.io/github/license/Kodoku05/u-jackxyz72-one-word-for-monday-b652034d)](LICENSE)
+[![Competition](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
+[![Rank](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/Kodoku05/u-jackxyz72-one-word-for-monday-b652034d/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
+[![Reward](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/Kodoku05/u-jackxyz72-one-word-for-monday-b652034d/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
 
 **Brinday** (BRIN-day): a brisk new name for Monday.
 
